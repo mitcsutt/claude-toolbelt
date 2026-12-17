@@ -39,12 +39,12 @@ Every claim carries a label. A guess never becomes a finding; an inferred claim 
 
 1. **Draft notes checked** (if given): `# · note · label · KEEP | REWRITE | DROP · evidence`.
 2. **Findings**, most severe first.
-3. **Verdict**: Approve | Request changes, with the one-sentence reason and any body/event mismatch.
+3. **Verdict**: SHIP | SHIP WITH FIXES | DO NOT SHIP, with the one-sentence reason; the review event (APPROVE | REQUEST_CHANGES) goes on the Tier line, with any body/event mismatch.
 
 ## Output contract
 
 Write your report to the path given in your brief, then return exactly one line:
-`<verdict> · T<tier> · <n> findings (BLOCK <n> / SHOULD <n> / COULD <n>) · <n> notes dropped · <report path>`.
+`<review event> · T<tier> · <n> findings (BLOCK <n> / SHOULD <n> / COULD <n>) · <n> notes dropped · <report path>`.
 No path in the brief: return the full report as your final message instead.
 
 ```
