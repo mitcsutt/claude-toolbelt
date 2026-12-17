@@ -27,6 +27,7 @@ This plugin keeps those pieces in one place, so a panel takes one sentence to as
 | `cost-hawk` | agent | Steady-state cost, growth, hot paths, LLM, CI and cloud spend, priced from a dated table (references/cost-hawk/) as a cost sheet with measured/estimated labels |
 | `rules-lawyer` | agent | Agent instructions (CLAUDE.md, AGENTS.md, rules, skills, commands, hooks, subagents, output styles, MCP descriptions): a load map, literal readings, a claim ledger, hook fixture runs and follower runs on risky lines |
 | `instruction-follower` | agent (helper) | Dispatched only by `rules-lawyer`: follows an artifact on paper for one scenario and reports where it had to guess |
+| `skeptical-senior` | agent | Reviews someone else's PR, and the reviewer's own draft notes on it: reads one level down before any cost or gating claim, tests each ask by imagining it done, asks for evidence a bug's diagnosis is real, prices cost as queries × calls × frequency, checks callers and repos outside the diff, labels every claim verified/inferred/guess, and checks the review event against the body |
 | `noise-filter` | agent | Final pass: parses every report in code, runs yes/no checks on each finding, spot-checks evidence, merges only same-cause findings, and accounts for every finding (`check-triage`) in a short triage with an at-a-glance block |
 | `/assemble-panel` | skill | Sizes and picks the panel, prints the roster, briefs and dispatches in parallel, runs `noise-filter`, presents one triage |
 

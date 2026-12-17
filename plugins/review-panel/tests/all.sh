@@ -10,7 +10,7 @@ AGENTS="$PLUGIN/agents"
 SKILL="$PLUGIN/skills/assemble-panel/SKILL.md"
 REFS="$PLUGIN/skills/assemble-panel/references"
 
-ROSTER="grumpy-senior paranoid-sre fact-checker dx-advocate threat-modeller goal-auditor outsider contract-keeper cost-hawk rules-lawyer noise-filter"
+ROSTER="grumpy-senior paranoid-sre fact-checker dx-advocate threat-modeller goal-auditor outsider contract-keeper cost-hawk rules-lawyer skeptical-senior noise-filter"
 HELPERS="instruction-follower"
 # Spawn policy as data: the reviewers allowed the Agent tool, and the one
 # agent type each may dispatch.
