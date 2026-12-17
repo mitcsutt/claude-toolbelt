@@ -25,6 +25,7 @@ Agents are dispatched as `review-panel:<name>`.
 | `contract-keeper` | Consumers of changed interfaces, migrations, backfill, version skew | Consumer matrix + safe rollout order |
 | `cost-hawk` | Steady-state cost, growth, hot paths, token and dollar spend | Cost sheet |
 | `rules-lawyer` | Agent instructions: what actually loads, literal misreadings, contradictions, stale or wrong claims, hooks that fail open, context waste | Load map + redline; follower runs on risky lines |
+| `skeptical-senior` | Someone else's PR and the reviewer's draft notes: claims made without reading the callee, asks that break something when done, unproven bug diagnoses, unpriced cost, callers outside the diff, verdict vs body | Draft notes checked (KEEP/REWRITE/DROP) + findings with verified/inferred labels |
 | `noise-filter` | Final pass only: merge, spot-check, drop noise | Consolidated triage |
 
 ## Step 0: Size the panel
@@ -70,6 +71,7 @@ Start from the core for the artifact type, then add one reviewer per signal unti
 | Something new people or agents will set up and use | `dx-advocate` |
 | Claims about how a platform, library or tool behaves | `fact-checker` |
 | A build-vs-buy question; prior art or existing tools | `outsider` |
+| Reviewing someone else's PR before posting, or checking a reviewer's draft notes and verdict | `skeptical-senior` |
 
 When the core plus the signals exceed the size, drop first a core reviewer whose lens has nothing to work on in this artifact (`fact-checker` with no platform claims), then the signal with the least at stake.
 

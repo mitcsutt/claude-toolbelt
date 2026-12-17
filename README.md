@@ -15,7 +15,7 @@ A small kit of Claude Code plugins and scripts I use day-to-day. Each piece is i
 | `postmortem`        | Generic structured retrospective generator — writes an 8-section postmortem to `docs/postmortems/` after any significant task. |
 | `orchestrate`       | Token-frugal orchestration doctrine for an expensive top-level model — reserve the expensive tier for judgment, route token-heavy bounded work to the cheapest capable subagent tier, demand compact traceable returns, and vet before acting. Model- and harness-agnostic; skill only. |
 | `git`               | A home for narrow git/GitHub helper skills. Currently ships `gh-pending-review` — add inline comments to a PR that already has a pending review, via GraphQL, without orphaning comments drafted elsewhere. |
-| `review-panel`      | Read-only persona reviewer subagents (grumpy senior, paranoid SRE, fact-checker, DX advocate, threat modeller, goal auditor, outsider, contract keeper, cost hawk, rules lawyer, noise filter) and `/assemble-panel`, which picks the right panel for a plan, spec, diff, decision or set of agent instructions, runs it in parallel and filters the reports into one triage. |
+| `review-panel`      | Read-only persona reviewer subagents (grumpy senior, paranoid SRE, fact-checker, DX advocate, threat modeller, goal auditor, outsider, contract keeper, cost hawk, rules lawyer, skeptical senior, noise filter) and `/assemble-panel`, which picks the right panel for a plan, spec, diff, decision or set of agent instructions, runs it in parallel and filters the reports into one triage. |
 
 ## Install
 
